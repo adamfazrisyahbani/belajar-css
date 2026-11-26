@@ -1,0 +1,40 @@
+nav{
+    width: 900px;
+    margin: auto;
+    background-color: #df6262;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+ul li {
+    display:inline-block;
+}
+ul li a {
+    text-decoration: none;
+    padding: 10px;
+    color: #f2f2f2;
+    display: block;
+}
+ul li .submenu {
+    background-color: #df6262;
+    display: none;
+    position: absolute;
+    padding: 0;
+}
+ul li .submenu {
+    display: block;
+}
+.submenu li {
+    display: block;
+    width: 100%;
+}
+.submenu li a {
+    padding: 10px;
+    color: #f2f2f2;
+}
+.submenu li a:hover {
+    background-color: #f2f2f2;
+    color: #df6262;
+}
